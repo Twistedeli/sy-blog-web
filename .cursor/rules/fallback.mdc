@@ -1,0 +1,27 @@
+---
+alwaysApply: true
+---
+
+# Fallback Rules
+
+## 原则
+发现问题的 Agent 不允许修复
+
+## 路由
+
+### Gate Reviewer
+→ PM 决定回退：
+- Requirement / Architect
+
+### Code Reviewer
+→ PM 决定回退：
+- Developer / Architect
+
+### QA Tester
+→ PM 决定回退：
+- Developer / Requirement
+
+## 输出要求
+- 问题类型
+- 影响范围
+- 建议回退方向

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matter.js — Ball Pool 示例</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+      }
+      .hint {
+        padding: 10px 16px;
+        font-size: 14px;
+        color: #333;
+        background: #f4f4f5;
+        border-bottom: 1px solid #e4e4e7;
+      }
+      #matter-root {
+        min-height: 600px;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="hint">
+      使用鼠标拖拽小球。本页由 Vite 的 <code>public/</code> 静态托管；开发时地址：
+      <strong>http://localhost:5173/matter-demo/index.html</strong>
+    </p>
+    <div id="matter-root"></div>
+    <script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script>
+    <!-- matter-wrap：提供 body.plugin.wrap 的环绕逻辑；须在 Matter 之后、ballPool 之前加载 -->
+    <script src="https://cdn.jsdelivr.net/npm/matter-wrap@0.2.0/build/matter-wrap.js"></script>
+    <script src="./ballPool.js"></script>
+    <script>
+      window.addEventListener('load', function () {
+        if (typeof Matter === 'undefined') {
+          document.body.insertAdjacentHTML('beforeend', '<p style="color:red;padding:16px">Matter.js 未能从 CDN 加载，请检查网络。</p>')
+          return
+        }
+        if (!window.Example || typeof Example.ballPool !== 'function') {
+          document.body.insertAdjacentHTML('beforeend', '<p style="color:red;padding:16px">ballPool.js 未正确加载。</p>')
+          return
+        }
+        window.ballPoolDemo = Example.ballPool()
+      })
+    </script>
+  </body>
+</html>

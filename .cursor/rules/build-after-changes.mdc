@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+---
+
+# Build After Changes
+
+当 Developer 修改代码后：
+
+必须：
+
+1. 执行验证 Skill
+2. 未通过禁止进入下一阶段

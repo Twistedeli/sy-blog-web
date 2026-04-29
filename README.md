@@ -37,6 +37,17 @@ src/
 - **Node.js**：建议 LTS（如 20+）
 - **包管理**：npm（仓库含 `package-lock.json`）
 
+## Matter.js 官方 Ball Pool 静态示例
+
+仓库内 **`public/matter-demo/`** 为 Matter 官方 demo 结构（`Render` + `Runner` + 鼠标约束），不经过 Vue 打包。
+
+1. 执行 `npm run dev`
+2. 浏览器打开：**http://localhost:5173/matter-demo/index.html**
+
+页面通过 CDN 加载 `matter-js@0.20.0`，再加载同目录下的 `ballPool.js`。`matter-wrap` 在未打包环境下不可用，try/catch 会静默跳过（环绕效果可能缺失，不影响主交互）。
+
+生产构建后同样可通过 **`/matter-demo/index.html`** 访问（`public` 会复制到 `dist` 根目录）。
+
 ## 快速开始
 
 ```bash

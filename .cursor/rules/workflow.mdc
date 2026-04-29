@@ -1,0 +1,19 @@
+---
+alwaysApply: true
+---
+
+# Workflow
+
+阶段顺序：
+
+1. Requirement
+2. Architecture
+3. Gate Review
+4. Development
+5. Code Review
+6. QA
+
+规则：
+
+- 不允许跳阶段
+- 未通过不得进入下一阶段

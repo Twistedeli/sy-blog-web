@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+
+# Multi-Agent Rules
+
+1. 每个 Agent 只能写自己 section
+2. 不允许修改其他 Agent 内容
+3. 必须基于已有内容继续推理
+4. 输出必须 append，不允许覆盖
